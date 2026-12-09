@@ -59,7 +59,7 @@
 
   /* hansgemachter.ai keeps its own house palette: ink & gold */
   .chamber.dark{background:linear-gradient(180deg,#171c29,#10131a);border-color:rgba(201,164,92,.4);color:#f2ead8}
-  .chamber.dark::before{background:linear-gradient(90deg,#8f7748,#c9a45c,#8f7748)}
+  .chamber.dark::before{background:var(--stripe)}
   .chamber.dark .num{background:#10131a;border-color:#c9a45c;color:#c9a45c}
   .chamber.dark .kind{color:#c9a45c}
   .chamber.dark .where{border-top-color:rgba(201,164,92,.35);color:#b9b2a2}
@@ -69,7 +69,7 @@
   /* infocusArts wears the r/hxmans sticker: orange + Comfortaa */
   .chamber.hx{background:#FF4500;border-color:#D63A00;color:#fff;
     font-family:'Comfortaa','Arial Rounded MT Bold','Helvetica Rounded',Arial,sans-serif}
-  .chamber.hx::before{background:#fff}
+  .chamber.hx::before{background:var(--stripe)}
   .chamber.hx .num{background:#fff;border-color:#fff;color:#FF4500}
   .chamber.hx .kind{color:#fff}
   .chamber.hx ul li::before{color:#fff}
@@ -86,7 +86,7 @@
     repeating-linear-gradient(-45deg, rgba(27,77,46,.08) 0 2px, rgba(27,77,46,0) 2px 18px),
     linear-gradient(165deg,#FFFFFF,#EDF4E8);
     border-color:#1B4D2E;color:#22301F}
-  .chamber.hs::before{background:linear-gradient(90deg,#12351F,#1B4D2E,#2E7D46)}
+  .chamber.hs::before{background:var(--stripe)}
   .chamber.hs h2{color:#1B4D2E}
   .chamber.hs .kind{color:#B33A2B}
   .chamber.hs .links a{color:#1B4D2E;border-color:#B9D2B0;background:#fff}
@@ -96,7 +96,7 @@
     repeating-linear-gradient(90deg, rgba(232,226,208,.12) 0 2px, rgba(232,226,208,0) 2px 16px),
     linear-gradient(160deg,#2A1D13,#17100B 60%,#0E0906);
     border-color:#3A2A1A;color:#EDE6D2}
-  .chamber.vc::before{background:linear-gradient(90deg,#C9BFA5,#EDE6D2,#C9BFA5)}
+  .chamber.vc::before{background:var(--stripe)}
   .chamber.vc h2{font-family:'Limelight',Georgia,serif;letter-spacing:.05em;color:#EDE6D2}
   .chamber.vc .kind{font-family:'Limelight',Georgia,serif;color:#C9BFA5;letter-spacing:.22em}
   .chamber.vc .links a{color:#EDE6D2;border-color:rgba(237,230,210,.5);background:rgba(237,230,210,.08)}
@@ -104,7 +104,7 @@
   /* infocusmovementCo: Midnight Teal (GM WA3815), smooth blue to teal, Astro badge lettering */
   .chamber.mv{background:linear-gradient(90deg,#17405C 0%,#1B5B74 35%,#20707A 65%,#1E7A6B 100%);
     border-color:#0E2E33;color:#F4FAF9;font-family:'Michroma','Arial Black',Arial,sans-serif}
-  .chamber.mv::before{background:linear-gradient(90deg,#9AA3AD,#F4F6F8,#9AA3AD)}
+  .chamber.mv::before{background:var(--stripe)}
   .chamber.mv h2{font-style:italic;letter-spacing:.03em;
     background:linear-gradient(180deg,#FFFFFF 20%,#C9D1D9 55%,#8E99A4 90%);
     -webkit-background-clip:text;background-clip:text;color:transparent}
