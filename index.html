@@ -13,6 +13,7 @@
     --stripe:linear-gradient(90deg,#e2543e 0 20%,#f08c1e 20% 40%,#f2c418 40% 60%,#3d9e4d 60% 80%,#1f6fb4 80% 100%);
   }
   *{margin:0;padding:0;box-sizing:border-box}
+  html,body{overflow-x:clip}
   body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;
     background-image:radial-gradient(ellipse at 50% -10%, #fffaf0 0%, var(--paper) 60%);}
   .wrap{max-width:1060px;margin:0 auto;padding:48px 24px 40px}
@@ -29,10 +30,10 @@
   .since{margin-top:8px;font-size:13px;letter-spacing:.42em;text-transform:uppercase;color:var(--red)}
   .addr-head{margin-top:16px;font-size:14px;color:var(--muted);letter-spacing:.14em}
   .stripebar{height:8px;border-radius:4px;background:var(--stripe);margin:30px 0 6px}
-  .grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:34px}
-  @media (max-width:760px){.grid{grid-template-columns:1fr}}
+  .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:34px}
+  @media (max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}}
   .chamber{background:var(--card);border:1px solid var(--line);border-radius:8px;
-    padding:26px 26px 22px;position:relative;box-shadow:var(--shadow)}
+    padding:26px 26px 22px;position:relative;box-shadow:var(--shadow);min-width:0}
   .chamber::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;border-radius:8px 8px 0 0;background:var(--stripe)}
   .num{position:absolute;top:-13px;left:20px;background:var(--paper);border:1.5px solid var(--red);
     color:var(--red);width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:15px}
@@ -112,13 +113,14 @@
   .chamber.mv .where{color:#D7E8E5;border-top-color:rgba(255,255,255,.4);font-family:inherit;font-size:11.5px;letter-spacing:.05em;line-height:1.8}
   @media (max-width:560px){
     .chamber.mv h2{font-size:17.5px;letter-spacing:.01em}
+    .chamber.vc h2{font-size:19px}
     .chamber.mv p{font-size:11.5px}
   }
   /* Dawn-of-the-web visitor counter, est. Dec 2026 */
   .hitcounter{margin:36px auto 2px;text-align:center;font-family:Verdana,Geneva,sans-serif}
   .hc-label{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
   .hc-tiles{display:inline-flex;gap:3px;background:#000;padding:6px;border:3px ridge #c8c8c8}
-  .hc-row{display:flex;align-items:center;justify-content:center;gap:10px}
+  .hc-row{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap}
   .hc-lead{font-size:14px;line-height:1}
   @media (max-width:560px){
     .hc-label{letter-spacing:.18em}
