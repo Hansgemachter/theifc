@@ -119,7 +119,14 @@
   .hc-label{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
   .hc-tiles{display:inline-flex;gap:3px;background:#000;padding:6px;border:3px ridge #c8c8c8}
   .hc-row{display:flex;align-items:center;justify-content:center;gap:10px}
-  .hc-lead{font-size:20px;line-height:1}
+  .hc-lead{font-size:14px;line-height:1}
+  @media (max-width:560px){
+    .hc-label{letter-spacing:.18em}
+    .hc-row{gap:7px}
+    .hc-lead{font-size:12px}
+    .hc-tiles{padding:5px;gap:2px}
+    .hc-tiles span{min-width:19px;font-size:21px}
+  }
   .hc-tiles span{display:inline-block;min-width:22px;padding:3px 0;background:linear-gradient(180deg,#2b2b2b,#000 55%,#1b1b1b);color:#39ff6a;font-family:'Courier New',Courier,monospace;font-weight:bold;font-size:24px;line-height:1;text-shadow:0 0 6px rgba(57,255,106,.85);border:1px inset #555}
   /* ROYGBIV: seven tiles, seven colors, the page's own rainbow */
   .hc-tiles span:nth-child(1){color:#E03A2F;text-shadow:0 0 6px rgba(224,58,47,.85)}
@@ -221,7 +228,6 @@
   <div class="hitcounter" id="hitcounter" aria-label="Visitor counter">
     <div class="hc-label">★ You are visitor ★</div>
     <div class="hc-row"><span class="hc-lead">💃🪄✨ •••</span><div class="hc-tiles" id="hc-tiles"><span>0</span><span>0</span><span>0</span><span>0</span><span>0</span><span>0</span><span>0</span></div></div>
-    <div class="hc-sub">counter est. Dec 2026 · best viewed at 800×600</div>
   </div>
 
   <div class="stripebar"></div>
