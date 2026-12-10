@@ -118,6 +118,8 @@
   .hitcounter{margin:36px auto 2px;text-align:center;font-family:Verdana,Geneva,sans-serif}
   .hc-label{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
   .hc-tiles{display:inline-flex;gap:3px;background:#000;padding:6px;border:3px ridge #c8c8c8}
+  .hc-row{display:flex;align-items:center;justify-content:center;gap:10px}
+  .hc-lead{font-size:20px;line-height:1}
   .hc-tiles span{display:inline-block;min-width:22px;padding:3px 0;background:linear-gradient(180deg,#2b2b2b,#000 55%,#1b1b1b);color:#39ff6a;font-family:'Courier New',Courier,monospace;font-weight:bold;font-size:24px;line-height:1;text-shadow:0 0 6px rgba(57,255,106,.85);border:1px inset #555}
   .hc-sub{margin-top:8px;font-size:10.5px;letter-spacing:.14em;color:var(--muted)}
 </style>
@@ -210,7 +212,7 @@
 
   <div class="hitcounter" id="hitcounter" aria-label="Visitor counter">
     <div class="hc-label">★ You are visitor ★</div>
-    <div class="hc-tiles" id="hc-tiles"><span>0</span><span>0</span><span>0</span><span>0</span><span>0</span><span>0</span><span>0</span></div>
+    <div class="hc-row"><span class="hc-lead">💃🪄✨ •••</span><div class="hc-tiles" id="hc-tiles"><span>0</span><span>0</span><span>0</span><span>0</span><span>0</span><span>0</span><span>0</span></div></div>
     <div class="hc-sub">counter est. Dec 2026 · best viewed at 800×600</div>
   </div>
 
